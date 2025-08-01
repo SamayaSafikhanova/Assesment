@@ -1,0 +1,97 @@
+{
+  "teachers": [
+    {
+      "id": 1,
+      "name": "Leyla3",
+      "surname": "Huseynova",
+      "patronymic": "Elman qizi",
+      "gender": "woman",
+      "pin": "60WY0BV",
+      "citizenship": "Azerbaycan",
+      "birthDate": "1990-11-15T00:00:00.000Z",
+      "workStartDate": "2005-10-23",
+      "languages": [
+        "eng",
+        "rus"
+      ],
+      "status": "Əmr var",
+      "matrialStatus": "Evli",
+      "cardSerialNumber": "AB123456",
+      "contact": {
+        "phone": "070234556",
+        "address": "Bakı şəhəri, Nizami rayonu, 28 may küçəsi",
+        "internalNumber": "3456",
+        "registrationAddress": "Bakı şəhəri, Nizami rayonu, 28 may küçəsi",
+        "email": "leyla@mail.ru"
+      },
+      "academic": {
+        "degree": "doctor",
+        "title": "phd",
+        "stateUnit": "0.5 ştat",
+        "state": "Saat hesabı",
+        "totalHours": "120",
+        "teachLanguages": [
+          "eng",
+          "rus"
+        ],
+        "knownLanguages": [
+          "Azerbaycan",
+          "Rus"
+        ],
+        "department": "math"
+      },
+      "subjects": [
+        "Programlasdirma esaslari",
+        "Verilenler bazasi",
+        "Riyazi analiz",
+        "Fizika ve mexanika"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ceyran ",
+      "surname": "Aliyeva",
+      "patronymic": "Huseyn qizi",
+      "citizenship": "Azerbaycan",
+      "matrialStatus": "Subay",
+      "gender": "women",
+      "pin": "60WY0BV",
+      "birthDate": "1980-11-23",
+      "workStartDate": "2015-10-23",
+      "languages": [
+        "eng",
+        "rus"
+      ],
+      "status": "Əmr var",
+      "cardSerialNumber": "AB123456",
+      "contact": {
+        "phone": "070234556",
+        "address": "Bakı şəhəri, Nizami rayonu, 28 may küçəsi",
+        "internalNumber": "3456",
+        "registrationAddress": "Bakı şəhəri, Nizami rayonu, 28 may küçəsi",
+        "email": "leyla@mail.ru"
+      },
+      "academic": {
+        "degree": "physics",
+        "title": "docent",
+        "stateUnit": "0.5 ştat",
+        "totalHours": "120",
+        "teachLanguages": [
+          "eng",
+          "rus"
+        ],
+        "knownLanguages": [
+          "Azerbaycan",
+          "Rus"
+        ],
+        "department": "physics"
+      },
+      "subjects": [
+        "Programlasdirma esaslari",
+        "Verilenler bazasi",
+        "Riyazi analiz",
+        "Fizika ve mexanika"
+      ]
+    }
+  ]
+}
